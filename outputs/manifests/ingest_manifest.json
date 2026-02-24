@@ -1,0 +1,78 @@
+{
+  "inputs": {
+    "CREDIT": {
+      "file": "Credit_monthly_2011_2025.xlsx",
+      "sha256": "b49ac811931fb0ca281c46c1612f3127683de6047c89f6f82da5a0e5e6a338ea"
+    },
+    "FX_USD_VND": {
+      "file": "FX_USD_VND_2011_2026.csv",
+      "sha256": "c3700281892e90cb63ed49c3289d6858543a4cd6c272b09813854401fc3e2f4b"
+    },
+    "M2": {
+      "file": "M2_monthly_2011_2026.xlsx",
+      "sha256": "23699c3072686bb0d1cff04be55783efe55595fd5bacd04e96d845953ef9bf1f"
+    },
+    "VNIBOR_1W": {
+      "file": "VNIBOR_1W_Daily_2011_2026.xlsx",
+      "sha256": "9ba309c824344fe4055f94d6be88efd569d0cf0885d6affaa05eab7ff99f0325"
+    },
+    "VNIBOR_ON": {
+      "file": "VNIBOR_ON_Daily_2011_2026.xlsx",
+      "sha256": "574c1b3ab0247e1581a89a037aae8437fcf3010a10a65756f998e9bffb5c5371"
+    },
+    "VNINDEX": {
+      "file": "VN_index_daily_2011_2026.csv",
+      "sha256": "0fa74d0a9e170b355f97a667669b6b200bb4b03b98b2ea27cc77e3f33945a936"
+    }
+  },
+  "panel_long_date_max": "2026-02-19",
+  "panel_long_date_min": "2011-01-04",
+  "panel_long_missing_ratio": 0.0,
+  "panel_long_rows": 15224,
+  "panel_wide_rows": 4002,
+  "run_at": "2026-02-20T08:11:07Z",
+  "series_stats": {
+    "CREDIT": {
+      "date_max": "2025-12-31",
+      "date_min": "2011-01-31",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 180
+    },
+    "FX_USD_VND": {
+      "date_max": "2026-02-19",
+      "date_min": "2011-01-20",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 3938
+    },
+    "M2": {
+      "date_max": "2025-08-31",
+      "date_min": "2011-12-31",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 165
+    },
+    "VNIBOR_1W": {
+      "date_max": "2025-07-24",
+      "date_min": "2011-01-04",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 3590
+    },
+    "VNIBOR_ON": {
+      "date_max": "2025-07-24",
+      "date_min": "2011-01-04",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 3591
+    },
+    "VNINDEX": {
+      "date_max": "2026-02-13",
+      "date_min": "2011-01-20",
+      "duplicates_resolved": 0,
+      "missing_ratio": 0.0,
+      "rows": 3760
+    }
+  }
+}

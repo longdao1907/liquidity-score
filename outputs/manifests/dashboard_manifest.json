@@ -1,0 +1,16 @@
+{
+  "date_max": "2026-02-19",
+  "date_min": "2011-01-04",
+  "inputs": {
+    "dq": "D:\\projects\\A-liquidity-score\\outputs\\dq\\dq_summary.json",
+    "dq_sha256": "44f7c299e31c17c2ce21d236ccda22317ac2cb6de4cbeb44dc4121501991e63a",
+    "score": "D:\\projects\\A-liquidity-score\\outputs\\score\\liquidity_score_daily.parquet",
+    "score_sha256": "fd57f21522ab040be110df97497e650d7f922dfc9118e5edb88ceda45fc921a1"
+  },
+  "missing_ratio": 0.019741837509491267,
+  "output": {
+    "dashboard": "D:\\projects\\A-liquidity-score\\outputs\\report\\dashboard.html"
+  },
+  "rows": 3951,
+  "run_at": "2026-02-20T15:23:21Z"
+}

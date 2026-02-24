@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "contrib_consistency": {
+      "max_abs_diff": 0.0,
+      "ok": true
+    },
+    "missing_post_warmup": false,
+    "monthly_alignment": {
+      "CREDIT_z": {
+        "checked": 3320,
+        "ok": false,
+        "violations": 45
+      },
+      "M2_z": {
+        "checked": 3088,
+        "ok": false,
+        "violations": 40
+      }
+    },
+    "score_bounds": true
+  },
+  "inputs": {
+    "dq": "D:\\projects\\A-liquidity-score\\outputs\\dq\\dq_summary.json",
+    "dq_sha256": "44f7c299e31c17c2ce21d236ccda22317ac2cb6de4cbeb44dc4121501991e63a",
+    "score": "D:\\projects\\A-liquidity-score\\outputs\\score\\liquidity_score_daily.parquet",
+    "score_sha256": "fd57f21522ab040be110df97497e650d7f922dfc9118e5edb88ceda45fc921a1"
+  },
+  "output": {
+    "report": "D:\\projects\\A-liquidity-score\\outputs\\report\\dashboard_validation.md"
+  },
+  "run_at": "2026-02-20T09:27:38Z"
+}

@@ -1,0 +1,52 @@
+﻿paths:
+  raw_dir: data/raw
+  processed_dir: data/processed
+  outputs_dir: outputs
+  logs_dir: outputs/logs
+files:
+  fx_usd_vnd: FX_USD_VND_2011_2026.csv
+  vnindex: VN_index_daily_2011_2026.csv
+  vnibor_on: VNIBOR_ON_Daily_2011_2026.xlsx
+  vnibor_1w: VNIBOR_1W_Daily_2011_2026.xlsx
+  m2: M2_monthly_2011_2026.xlsx
+  credit: Credit_monthly_2011_2025.xlsx
+analysis:
+  start_date: '2011-01-01'
+ingest:
+  dedupe: keep_last
+dq:
+  mad_z_thresh: 5.0
+  max_missing_blocks: 10
+  max_outliers: 10
+score:
+  return_type: pct_change
+  daily_z_window_days: 1095
+  daily_z_min_periods: 60
+  monthly_z_window_months: 60
+  monthly_z_min_periods: 12
+  winsorize_lower: 0.01
+  winsorize_upper: 0.99
+  vnibor_level_weight: 0.5
+  vnibor_delta_weight: 0.5
+  weights:
+    FX_USD_VND: 0.2
+    VNINDEX: 0.2
+    VNIBOR_ON: 0.15
+    VNIBOR_1W: 0.15
+    M2: 0.15
+    CREDIT: 0.15
+  signs:
+    FX_USD_VND: -1
+    VNINDEX: 1
+    VNIBOR_ON: -1
+    VNIBOR_1W: -1
+    M2: 1
+    CREDIT: 1
+  scale:
+    base: 50
+    factor: 10
+dashboard:
+  regime_low_pct: 0.05
+  regime_high_pct: 0.95
+  episode_min_len: 5
+  warmup_days: 60

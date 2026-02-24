@@ -1,0 +1,12 @@
+{
+  "date_max": "2026-02-19",
+  "date_min": "2011-01-04",
+  "input": {
+    "panel_long": "D:\\projects\\A-liquidity-score\\data\\processed\\panel_long.parquet",
+    "sha256": "4ce6acd6c70eb15e2372696187565215a6bb17ad2f39ae21b091ad043a753708"
+  },
+  "missing_ratio": 0.0,
+  "rows": 15224,
+  "run_at": "2026-02-20T08:11:36Z",
+  "series_count": 6
+}
